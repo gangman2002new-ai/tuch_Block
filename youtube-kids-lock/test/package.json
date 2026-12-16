@@ -1,0 +1,12 @@
+{
+  "name": "youtube-kids-lock-test",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Smoke-тест для userscript youtube-kids-lock.user.js (jsdom)",
+  "scripts": {
+    "test": "node smoke.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.1"
+  }
+}
